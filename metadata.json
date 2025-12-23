@@ -1,0 +1,8 @@
+
+{
+  "name": "Rifa da Sorte - Digital",
+  "description": "Uma aplicação completa para gestão de rifas de 100 números, com interface para clientes e painel administrativo para confirmação de pagamentos e envio de notificações via WhatsApp.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+    "config": {
+        "prizeName": "Um Pared\u00e3o",
+        "prizeImage": "uploads\/premio_694825d30f31f.jpg",
+        "pricePerNumber": 100,
+        "winningNumber": null,
+        "isFinished": false,
+        "drawDate": "21\/12\/2025 15:25:20",
+        "adminPassword": "$2y$10$eY9u2SlOIFYIesUsky61OuwPaUh3C.9CXjfaMZ0ifuAir2Enw0p6q"
+    },
+    "reservations": [
+        {
+            "id": "1766412977294",
+            "name": "Maria Jos\u00e9",
+            "phone": "(85) 98825.9163",
+            "numbers": [
+                46,
+                23,
+                62,
+                88
+            ],
+            "status": "paid",
+            "createdAt": "2025-12-22T14:16:17.294Z"
+        }
+    ]
+}
